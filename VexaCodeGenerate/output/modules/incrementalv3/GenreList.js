@@ -1,6 +1,6 @@
 // GENERATED_CONTENT_START:module_header
 // Automatically generated Vuex module - GenreList
-// Generation time: 2026-04-07 12:12:40
+// Generation time: 2026-07-05 12:05:46
 // WARNING: Do not modify the content inside GENERATED_CONTENT blocks.
 // genreLists:{'genreId': 'number', 'genreType': 'string', 'genreIntroduce': 'string'}
 // GENERATED_CONTENT_END:module_header
@@ -14,6 +14,7 @@ export default {
     // GENERATED_CONTENT_START:state_generated_field
     genreLists: [],
     // GENERATED_CONTENT_END:state_generated_field
+  currentEditingGenre: null,
   }),
 
   mutations: {
@@ -22,6 +23,12 @@ export default {
       state.genreLists = payload
     },
     // GENERATED_CONTENT_END:mutation_set_data
+  SET_CURRENT_EDITING_GENRE(state, genre) {
+      state.currentEditingGenre = genre
+    },
+    CLEAR_CURRENT_EDITING_GENRE(state) {
+      state.currentEditingGenre = null
+    },
   },
 
   actions: {
@@ -37,5 +44,29 @@ export default {
       }
     },
     // GENERATED_CONTENT_END:action_fetch_data
+  async saveGenre({ commit, state }, genreData) {
+      try {
+        const isEdit = genreData.genreId && state.currentEditingGenre
+        const method = isEdit ? 'put' : 'post'
+        const url = isEdit ? `/genres/${genreData.genreId}` : '/genres'
+
+        // Hypothetical API call
+        const response = { data: { ...genreData, genreId: isEdit ? genreData.genreId : Date.now() } }
+
+        if (isEdit) {
+          const index = state.genreLists.findIndex(g => g.genreId === genreData.genreId)
+          if (index !== -1) {
+            state.genreLists.splice(index, 1, response.data)
+          }
+        } else {
+          state.genreLists.push(response.data)
+        }
+        commit('CLEAR_CURRENT_EDITING_GENRE')
+        return response.data
+      } catch (error) {
+        console.error('Genre saving failed:', error)
+        throw error
+      }
+    },
   }
 }

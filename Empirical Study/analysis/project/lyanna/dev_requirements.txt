@@ -1,0 +1,10 @@
+bandit==1.7.4
+flake8==4.0.1
+isort==5.10.1
+autopep8==1.6.0
+mypy==0.941
+types-PyYAML==6.0.5
+types-redis==4.1.18
+pycodestyle==2.8.0
+pyflakes==2.4.0
+ipython==8.10.0

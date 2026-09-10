@@ -1,0 +1,1 @@
+import{_ as i,j as t,x as e,n as o}from"./index.js";import{T as r}from"./topic-detail.js";import"./index3.js";import"./index5.js";import"./index4.js";var s=i({name:"CreateForm",components:{TopicDetail:r}},[["render",function(i,r,s,a,n,m){const p=t("topic-detail");return o(),e(p,{"is-edit":!1})}]]);export{s as default};

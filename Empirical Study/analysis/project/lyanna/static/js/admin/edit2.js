@@ -1,0 +1,1 @@
+import{_ as t,j as s,x as o,n as i}from"./index.js";import{P as e}from"./post-detail.js";import"./index3.js";import"./index4.js";import"./index5.js";var r=t({name:"EditPostForm",components:{PostDetail:e}},[["render",function(t,e,r,n,a,d){const m=s("post-detail");return i(),o(m,{"is-edit":!0})}]]);export{r as default};

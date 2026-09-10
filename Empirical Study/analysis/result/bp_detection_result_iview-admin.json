@@ -1,0 +1,77 @@
+{
+  "project": "project\\iview-admin",
+  "D1_modularity": {
+    "uses_modules_option": false,
+    "total_module_like_files": 2,
+    "namespaced_module_count": 0,
+    "namespaced_ratio": 0.0,
+    "domain_oriented_module_count": 1,
+    "ui_oriented_module_count": 0,
+    "assessment": "MEDIUM"
+  },
+  "D2_mapping_clarity": {
+    "total_components_scanned": 34,
+    "components_with_vuex_interaction": 4,
+    "mapState_usage_count": 0,
+    "mapGetters_usage_count": 1,
+    "mapActions_usage_count": 2,
+    "total_declarative_helper_usage": 3,
+    "direct_store_access_count": 9,
+    "declarative_vs_direct_ratio": 0.33,
+    "assessment": "MEDIUM"
+  },
+  "D3_structural_consistency": {
+    "logical_modules_identified": 4,
+    "modules_with_complete_skeleton": 4,
+    "skeleton_consistency_score": 1.0,
+    "module_details": [
+      {
+        "module_name": "app",
+        "files": [
+          "app.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "app",
+        "files": [
+          "app.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "user",
+        "files": [
+          "user.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "user",
+        "files": [
+          "user.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      }
+    ],
+    "separation_of_concerns_violations": [],
+    "violation_count": 0,
+    "assessment": "HIGH"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "project": "project\\PreVue",
+  "D1_modularity": {
+    "uses_modules_option": false,
+    "total_module_like_files": 0,
+    "namespaced_module_count": 0,
+    "namespaced_ratio": 0.0,
+    "domain_oriented_module_count": 0,
+    "ui_oriented_module_count": 0,
+    "assessment": "LOW"
+  },
+  "D2_mapping_clarity": {
+    "total_components_scanned": 23,
+    "components_with_vuex_interaction": 19,
+    "mapState_usage_count": 13,
+    "mapGetters_usage_count": 0,
+    "mapActions_usage_count": 12,
+    "total_declarative_helper_usage": 25,
+    "direct_store_access_count": 37,
+    "declarative_vs_direct_ratio": 0.68,
+    "assessment": "MEDIUM"
+  },
+  "D3_structural_consistency": {
+    "logical_modules_identified": 4,
+    "modules_with_complete_skeleton": 2,
+    "skeleton_consistency_score": 0.5,
+    "module_details": [
+      {
+        "module_name": "htmlElementMap",
+        "files": [
+          "htmlElementMap.ts"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "icons",
+        "files": [
+          "icons.ts"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "stateIndex",
+        "files": [
+          "stateIndex.ts"
+        ],
+        "state": true,
+        "getters": false,
+        "mutations": false,
+        "actions": false,
+        "complete_skeleton": false
+      },
+      {
+        "module_name": "stateIndex",
+        "files": [
+          "stateIndex.ts"
+        ],
+        "state": true,
+        "getters": false,
+        "mutations": false,
+        "actions": false,
+        "complete_skeleton": false
+      }
+    ],
+    "separation_of_concerns_violations": [],
+    "violation_count": 0,
+    "assessment": "MEDIUM"
+  }
+}

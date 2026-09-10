@@ -1,0 +1,143 @@
+{
+  "project": "project\\vue-realworld-example-app-116b91944478860597b4fa2807ed99a2d873c734",
+  "D1_modularity": {
+    "uses_modules_option": false,
+    "total_module_like_files": 5,
+    "namespaced_module_count": 0,
+    "namespaced_ratio": 0.0,
+    "domain_oriented_module_count": 3,
+    "ui_oriented_module_count": 1,
+    "assessment": "MEDIUM"
+  },
+  "D2_mapping_clarity": {
+    "total_components_scanned": 24,
+    "components_with_vuex_interaction": 13,
+    "mapState_usage_count": 2,
+    "mapGetters_usage_count": 10,
+    "mapActions_usage_count": 0,
+    "total_declarative_helper_usage": 12,
+    "direct_store_access_count": 13,
+    "declarative_vs_direct_ratio": 0.92,
+    "assessment": "MEDIUM"
+  },
+  "D3_structural_consistency": {
+    "logical_modules_identified": 10,
+    "modules_with_complete_skeleton": 8,
+    "skeleton_consistency_score": 0.8,
+    "module_details": [
+      {
+        "module_name": "article",
+        "files": [
+          "article.module.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "article",
+        "files": [
+          "article.module.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "auth",
+        "files": [
+          "auth.module.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "auth",
+        "files": [
+          "auth.module.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "home",
+        "files": [
+          "home.module.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "home",
+        "files": [
+          "home.module.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "profile",
+        "files": [
+          "profile.module.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "profile",
+        "files": [
+          "profile.module.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "settings",
+        "files": [
+          "settings.module.js"
+        ],
+        "state": true,
+        "getters": false,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": false
+      },
+      {
+        "module_name": "settings",
+        "files": [
+          "settings.module.js"
+        ],
+        "state": true,
+        "getters": false,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": false
+      }
+    ],
+    "separation_of_concerns_violations": [],
+    "violation_count": 0,
+    "assessment": "HIGH"
+  }
+}

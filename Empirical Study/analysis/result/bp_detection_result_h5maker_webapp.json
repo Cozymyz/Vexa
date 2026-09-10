@@ -1,0 +1,99 @@
+{
+  "project": "project\\h5maker\\webapp",
+  "D1_modularity": {
+    "uses_modules_option": false,
+    "total_module_like_files": 2,
+    "namespaced_module_count": 0,
+    "namespaced_ratio": 0.0,
+    "domain_oriented_module_count": 0,
+    "ui_oriented_module_count": 0,
+    "assessment": "MEDIUM"
+  },
+  "D2_mapping_clarity": {
+    "total_components_scanned": 24,
+    "components_with_vuex_interaction": 17,
+    "mapState_usage_count": 0,
+    "mapGetters_usage_count": 0,
+    "mapActions_usage_count": 0,
+    "total_declarative_helper_usage": 0,
+    "direct_store_access_count": 105,
+    "declarative_vs_direct_ratio": 0.0,
+    "assessment": "LOW"
+  },
+  "D3_structural_consistency": {
+    "logical_modules_identified": 6,
+    "modules_with_complete_skeleton": 0,
+    "skeleton_consistency_score": 0.0,
+    "module_details": [
+      {
+        "module_name": "actions",
+        "files": [
+          "actions.js"
+        ],
+        "state": false,
+        "getters": false,
+        "mutations": false,
+        "actions": true,
+        "complete_skeleton": false
+      },
+      {
+        "module_name": "actions",
+        "files": [
+          "actions.js"
+        ],
+        "state": false,
+        "getters": false,
+        "mutations": false,
+        "actions": true,
+        "complete_skeleton": false
+      },
+      {
+        "module_name": "mutation-type",
+        "files": [
+          "mutation-type.js"
+        ],
+        "state": false,
+        "getters": false,
+        "mutations": true,
+        "actions": false,
+        "complete_skeleton": false
+      },
+      {
+        "module_name": "mutation-type",
+        "files": [
+          "mutation-type.js"
+        ],
+        "state": false,
+        "getters": false,
+        "mutations": true,
+        "actions": false,
+        "complete_skeleton": false
+      },
+      {
+        "module_name": "mutations",
+        "files": [
+          "mutations.js"
+        ],
+        "state": false,
+        "getters": false,
+        "mutations": true,
+        "actions": false,
+        "complete_skeleton": false
+      },
+      {
+        "module_name": "mutations",
+        "files": [
+          "mutations.js"
+        ],
+        "state": false,
+        "getters": false,
+        "mutations": true,
+        "actions": false,
+        "complete_skeleton": false
+      }
+    ],
+    "separation_of_concerns_violations": [],
+    "violation_count": 0,
+    "assessment": "LOW"
+  }
+}

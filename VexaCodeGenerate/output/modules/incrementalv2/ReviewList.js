@@ -1,6 +1,6 @@
 // GENERATED_CONTENT_START:module_header
 // Automatically generated Vuex module - ReviewList
-// Generation time: 2026-04-07 12:09:29
+// Generation time: 2026-07-05 12:05:01
 // WARNING: Do not modify the content inside GENERATED_CONTENT blocks.
 // reviewLists:{'reviewId': 'number', 'reviewName': 'string', 'reviewContent': 'string'}
 // GENERATED_CONTENT_END:module_header

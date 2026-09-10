@@ -1,0 +1,143 @@
+{
+  "project": "project\\douban-movie",
+  "D1_modularity": {
+    "uses_modules_option": false,
+    "total_module_like_files": 5,
+    "namespaced_module_count": 0,
+    "namespaced_ratio": 0.0,
+    "domain_oriented_module_count": 1,
+    "ui_oriented_module_count": 1,
+    "assessment": "MEDIUM"
+  },
+  "D2_mapping_clarity": {
+    "total_components_scanned": 13,
+    "components_with_vuex_interaction": 0,
+    "mapState_usage_count": 0,
+    "mapGetters_usage_count": 0,
+    "mapActions_usage_count": 0,
+    "total_declarative_helper_usage": 0,
+    "direct_store_access_count": 0,
+    "declarative_vs_direct_ratio": 0.0,
+    "assessment": "LOW"
+  },
+  "D3_structural_consistency": {
+    "logical_modules_identified": 10,
+    "modules_with_complete_skeleton": 10,
+    "skeleton_consistency_score": 1.0,
+    "module_details": [
+      {
+        "module_name": "comments",
+        "files": [
+          "comments.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "comments",
+        "files": [
+          "comments.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "home",
+        "files": [
+          "home.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "home",
+        "files": [
+          "home.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "more",
+        "files": [
+          "more.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "more",
+        "files": [
+          "more.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "moviedetail",
+        "files": [
+          "moviedetail.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "moviedetail",
+        "files": [
+          "moviedetail.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "tag",
+        "files": [
+          "tag.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      },
+      {
+        "module_name": "tag",
+        "files": [
+          "tag.js"
+        ],
+        "state": true,
+        "getters": true,
+        "mutations": true,
+        "actions": true,
+        "complete_skeleton": true
+      }
+    ],
+    "separation_of_concerns_violations": [],
+    "violation_count": 0,
+    "assessment": "HIGH"
+  }
+}
