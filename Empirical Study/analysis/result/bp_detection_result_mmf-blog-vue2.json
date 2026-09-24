@@ -21,8 +21,8 @@
     "assessment": "MEDIUM"
   },
   "D3_structural_consistency": {
-    "logical_modules_identified": 15,
-    "modules_with_complete_skeleton": 15,
+    "logical_modules_identified": 8,
+    "modules_with_complete_skeleton": 8,
     "skeleton_consistency_score": 1.0,
     "module_details": [
       {
@@ -48,42 +48,9 @@
         "complete_skeleton": true
       },
       {
-        "module_name": "backend-admin",
-        "files": [
-          "backend-admin.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
         "module_name": "backend-article",
         "files": [
           "backend-article.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "backend-article",
-        "files": [
-          "backend-article.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "backend-user",
-        "files": [
-          "backend-user.js"
         ],
         "state": true,
         "getters": true,
@@ -114,28 +81,6 @@
         "complete_skeleton": true
       },
       {
-        "module_name": "frontend-article",
-        "files": [
-          "frontend-article.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "global-category",
-        "files": [
-          "global-category.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
         "module_name": "global-category",
         "files": [
           "global-category.js"
@@ -150,28 +95,6 @@
         "module_name": "global-comment",
         "files": [
           "global-comment.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "global-comment",
-        "files": [
-          "global-comment.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "global",
-        "files": [
-          "global.js"
         ],
         "state": true,
         "getters": true,

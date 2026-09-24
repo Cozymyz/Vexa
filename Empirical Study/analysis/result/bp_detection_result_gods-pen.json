@@ -21,23 +21,10 @@
     "assessment": "MEDIUM"
   },
   "D3_structural_consistency": {
-    "logical_modules_identified": 4,
+    "logical_modules_identified": 3,
     "modules_with_complete_skeleton": 0,
     "skeleton_consistency_score": 0.0,
     "module_details": [
-      {
-        "module_name": "root",
-        "files": [
-          "index.js",
-          "actions.js",
-          "mutations.js"
-        ],
-        "state": false,
-        "getters": false,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": false
-      },
       {
         "module_name": "root",
         "files": [

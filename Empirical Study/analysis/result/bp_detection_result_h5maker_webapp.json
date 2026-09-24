@@ -21,7 +21,7 @@
     "assessment": "LOW"
   },
   "D3_structural_consistency": {
-    "logical_modules_identified": 6,
+    "logical_modules_identified": 3,
     "modules_with_complete_skeleton": 0,
     "skeleton_consistency_score": 0.0,
     "module_details": [
@@ -37,42 +37,9 @@
         "complete_skeleton": false
       },
       {
-        "module_name": "actions",
-        "files": [
-          "actions.js"
-        ],
-        "state": false,
-        "getters": false,
-        "mutations": false,
-        "actions": true,
-        "complete_skeleton": false
-      },
-      {
         "module_name": "mutation-type",
         "files": [
           "mutation-type.js"
-        ],
-        "state": false,
-        "getters": false,
-        "mutations": true,
-        "actions": false,
-        "complete_skeleton": false
-      },
-      {
-        "module_name": "mutation-type",
-        "files": [
-          "mutation-type.js"
-        ],
-        "state": false,
-        "getters": false,
-        "mutations": true,
-        "actions": false,
-        "complete_skeleton": false
-      },
-      {
-        "module_name": "mutations",
-        "files": [
-          "mutations.js"
         ],
         "state": false,
         "getters": false,

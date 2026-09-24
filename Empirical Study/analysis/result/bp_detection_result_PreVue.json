@@ -21,9 +21,9 @@
     "assessment": "MEDIUM"
   },
   "D3_structural_consistency": {
-    "logical_modules_identified": 4,
+    "logical_modules_identified": 3,
     "modules_with_complete_skeleton": 2,
-    "skeleton_consistency_score": 0.5,
+    "skeleton_consistency_score": 0.67,
     "module_details": [
       {
         "module_name": "htmlElementMap",
@@ -46,17 +46,6 @@
         "mutations": true,
         "actions": true,
         "complete_skeleton": true
-      },
-      {
-        "module_name": "stateIndex",
-        "files": [
-          "stateIndex.ts"
-        ],
-        "state": true,
-        "getters": false,
-        "mutations": false,
-        "actions": false,
-        "complete_skeleton": false
       },
       {
         "module_name": "stateIndex",

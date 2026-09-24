@@ -607,34 +607,6 @@ class VuexBPDetector:
                     if skeleton_complete:
                         complete_skeleton_count += 1
 
-            # Determine skeleton from combined props OR fallback to filename heuristics
-            if combined_props:
-                has_state = 'state' in combined_props
-                has_getters = 'getters' in combined_props
-                has_mutations = 'mutations' in combined_props
-                has_actions = 'actions' in combined_props
-            else:
-                # Fallback: infer from filenames
-                has_state = any('state' in f.name.lower() for f in files)
-                has_getters = any('getter' in f.name.lower() for f in files)
-                has_mutations = any('mutation' in f.name.lower() for f in files)
-                has_actions = any('action' in f.name.lower() for f in files)
-
-            if has_state or has_mutations or has_actions:
-                total_real_modules += 1
-                skeleton_complete = all([has_state, has_getters, has_mutations, has_actions])
-                module_details.append({
-                    "module_name": module_name,
-                    "files": [f.name for f in files],
-                    "state": has_state,
-                    "getters": has_getters,
-                    "mutations": has_mutations,
-                    "actions": has_actions,
-                    "complete_skeleton": skeleton_complete
-                })
-                if skeleton_complete:
-                    complete_skeleton_count += 1
-
         skeleton_score = round(complete_skeleton_count / max(total_real_modules, 1), 2)
         violation_count = len(violation_details)
 

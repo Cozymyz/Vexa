@@ -21,9 +21,9 @@
     "assessment": "HIGH"
   },
   "D3_structural_consistency": {
-    "logical_modules_identified": 5,
+    "logical_modules_identified": 4,
     "modules_with_complete_skeleton": 3,
-    "skeleton_consistency_score": 0.6,
+    "skeleton_consistency_score": 0.75,
     "module_details": [
       {
         "module_name": "api-requests",
@@ -46,17 +46,6 @@
         "mutations": true,
         "actions": true,
         "complete_skeleton": true
-      },
-      {
-        "module_name": "mutations",
-        "files": [
-          "mutations.ts"
-        ],
-        "state": false,
-        "getters": false,
-        "mutations": true,
-        "actions": false,
-        "complete_skeleton": false
       },
       {
         "module_name": "mutations",

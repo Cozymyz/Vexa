@@ -21,8 +21,8 @@
     "assessment": "MEDIUM"
   },
   "D3_structural_consistency": {
-    "logical_modules_identified": 10,
-    "modules_with_complete_skeleton": 8,
+    "logical_modules_identified": 5,
+    "modules_with_complete_skeleton": 4,
     "skeleton_consistency_score": 0.8,
     "module_details": [
       {
@@ -37,42 +37,9 @@
         "complete_skeleton": true
       },
       {
-        "module_name": "article",
-        "files": [
-          "article.module.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
         "module_name": "auth",
         "files": [
           "auth.module.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "auth",
-        "files": [
-          "auth.module.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "home",
-        "files": [
-          "home.module.js"
         ],
         "state": true,
         "getters": true,
@@ -101,28 +68,6 @@
         "mutations": true,
         "actions": true,
         "complete_skeleton": true
-      },
-      {
-        "module_name": "profile",
-        "files": [
-          "profile.module.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "settings",
-        "files": [
-          "settings.module.js"
-        ],
-        "state": true,
-        "getters": false,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": false
       },
       {
         "module_name": "settings",

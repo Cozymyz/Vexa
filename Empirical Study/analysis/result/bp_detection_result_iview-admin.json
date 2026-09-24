@@ -21,36 +21,14 @@
     "assessment": "MEDIUM"
   },
   "D3_structural_consistency": {
-    "logical_modules_identified": 4,
-    "modules_with_complete_skeleton": 4,
+    "logical_modules_identified": 2,
+    "modules_with_complete_skeleton": 2,
     "skeleton_consistency_score": 1.0,
     "module_details": [
       {
         "module_name": "app",
         "files": [
           "app.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "app",
-        "files": [
-          "app.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "user",
-        "files": [
-          "user.js"
         ],
         "state": true,
         "getters": true,

@@ -21,8 +21,8 @@
     "assessment": "LOW"
   },
   "D3_structural_consistency": {
-    "logical_modules_identified": 10,
-    "modules_with_complete_skeleton": 10,
+    "logical_modules_identified": 5,
+    "modules_with_complete_skeleton": 5,
     "skeleton_consistency_score": 1.0,
     "module_details": [
       {
@@ -37,28 +37,6 @@
         "complete_skeleton": true
       },
       {
-        "module_name": "comments",
-        "files": [
-          "comments.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "home",
-        "files": [
-          "home.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
         "module_name": "home",
         "files": [
           "home.js"
@@ -81,42 +59,9 @@
         "complete_skeleton": true
       },
       {
-        "module_name": "more",
-        "files": [
-          "more.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
         "module_name": "moviedetail",
         "files": [
           "moviedetail.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "moviedetail",
-        "files": [
-          "moviedetail.js"
-        ],
-        "state": true,
-        "getters": true,
-        "mutations": true,
-        "actions": true,
-        "complete_skeleton": true
-      },
-      {
-        "module_name": "tag",
-        "files": [
-          "tag.js"
         ],
         "state": true,
         "getters": true,
