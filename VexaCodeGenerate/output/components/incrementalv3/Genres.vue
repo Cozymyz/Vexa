@@ -6,29 +6,7 @@
 // GENERATED_CONTENT_END:component_header
 
 <template>
-<div class="genre-management">
-  <h1>Genre Management</h1>
-  <div class="control-bar">
-    <input
-      v-model="searchQuery"
-      placeholder="Search Genre"
-      class="search-input"
-    />
-    <button @click="showAddDialog = true" class="add-button">+ add Genre</button>
-  </div>
-  <ul v-if="filteredGenres.length" class="genre-list">
-    <li v-for="genre in filteredGenres" :key="genre.genreId" class="genre-item">
-      <span class="name">{{ genre.genreName }}</span>
-      <span class="intro">{{ genre.genreIntroduce }}</span>
-      <button @click="editGenre(genre)" class="edit-btn">edit</button>
-    </li>
-  </ul>
-  <p v-else>No data available for any Genre or no search results found.</p>
-
-  <div v-if="showAddDialog" class="dialog">
-    <!-- AddDialog -->
-  </div>
-</div>
+<!-- Add component UI code here -->
 </template>
 
 // GENERATED_CONTENT_START:module_config_export

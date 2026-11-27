@@ -1,0 +1,103 @@
+<template>
+	<div class="app-container">
+		<el-container>
+			<el-main>
+				<router-view></router-view>
+
+				<el-header>Vexa Demo</el-header>
+
+				<el-row :gutter="30">
+{% for comp in components %}
+					<el-col :span="6">
+						<div class="vuecomponent grid-content ep-bg-purple" @click="openDrawer{{ loop.index }}">
+							<span style="margin: auto;">{{ comp | split_camel }}</span>
+						</div>
+					</el-col>
+{% endfor %}
+				</el-row>
+
+				<!-- Dynamically loading components -->
+{% for comp in components %}
+				<component
+					:is="{{ comp }}"
+					v-if="drawer{{ loop.index }}"
+					v-model:visible="drawer{{ loop.index }}"
+					:ref="{{ comp }}"
+				/>
+{% endfor %}
+			</el-main>
+		</el-container>
+	</div>
+</template>
+
+<script setup lang="ts">
+import { ref, defineAsyncComponent } from 'vue'
+
+{% for comp in components %}
+const drawer{{ loop.index }} = ref(false)
+const {{ comp }} = ref(null)
+
+{% endfor %}
+{% for comp in components %}
+const openDrawer{{ loop.index }} = async () => {
+  drawer{{ loop.index }}.value = true
+  if (!{{ comp }}.value) {
+    {{ comp }}.value = defineAsyncComponent(() => 
+      import('@/components/{{ comp }}.vue')
+    )
+  }
+}
+
+{% endfor %}
+</script>
+
+<style>
+	.el-main{
+		padding: 0 20px 0 20px;
+		height: 100%;
+	}
+	.el-header{
+		height: 12%;
+		background-color: #2d3a4b;
+		font-size: x-large;
+		color: #fff;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.app-container{
+		height: 100%;
+		overflow: hidden;
+	}
+	.el-container{
+		height: 100%;
+	}
+	.el-row {
+		height: 35%;
+		margin-top: 10%;
+	}
+	.el-row:last-child {
+		margin-bottom: 0;
+	}
+	.el-col {
+		border-radius: 4px;
+	}
+
+	.grid-content {
+		border-radius: 4px;
+		min-height: 36px;
+	}
+
+	.vuecomponent {
+		height: 100%;
+		margin: auto;
+		box-shadow: var(--el-box-shadow-dark);
+	}
+
+	.vuecomponent>span {
+		height: 50%;
+		display: flex;
+		align-items: flex-end;
+		justify-content: center;
+	}
+</style>
