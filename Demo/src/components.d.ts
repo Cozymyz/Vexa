@@ -8,7 +8,10 @@ export {}
 /* prettier-ignore */
 declare module 'vue' {
   export interface GlobalComponents {
+    Books: typeof import('./components/Books.vue')['default']
+    Cloting: typeof import('./components/Cloting.vue')['default']
     copy: typeof import('./components/VueComponent3 copy.vue')['default']
+    Drinks: typeof import('./components/Drinks.vue')['default']
     ElAside: typeof import('element-plus/es')['ElAside']
     ElCol: typeof import('element-plus/es')['ElCol']
     ElContainer: typeof import('element-plus/es')['ElContainer']
@@ -20,6 +23,7 @@ declare module 'vue' {
     ElMenuItem: typeof import('element-plus/es')['ElMenuItem']
     ElRow: typeof import('element-plus/es')['ElRow']
     ElSubMenu: typeof import('element-plus/es')['ElSubMenu']
+    Fruits: typeof import('./components/Fruits.vue')['default']
     Genres: typeof import('./components/Genres.vue')['default']
     HelloWorld: typeof import('./components/HelloWorld.vue')['default']
     Index: typeof import('./components/Index.vue')['default']

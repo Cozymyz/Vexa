@@ -1,8 +1,8 @@
 // GENERATED_CONTENT_START:component_header
-// Automatically generated Vue component - PreferencesView.vue
-// Generation time: 2026-11-27 10:01:15
+// Automatically generated Vue component - Fruits.vue
+// Generation time: 2026-11-30 21:36:15
 // WARNING: Do not modify the content inside GENERATED_CONTENT blocks.
-// modules: [{'extent': 'session', 'fields': {'settingId': 'number', 'settingName': 'string', 'settingIntroduce': 'string'}, 'name': 'GeneralSettings', 'singular': 'GeneralSetting', 'fetch_action': 'fetchGeneralSetting', 'skip_if_exists': True}]
+// modules: [{'extent': 'component', 'fields': {'appleId': 'number'}, 'name': 'Apple', 'singular': 'Apple', 'fetch_action': 'fetchApple', 'skip_if_exists': False}, {'extent': 'component', 'fields': {'bananaId': 'number'}, 'name': 'Banana', 'singular': 'Banana', 'fetch_action': 'fetchBanana', 'skip_if_exists': False}, {'extent': 'component', 'fields': {'orangeId': 'number'}, 'name': 'Orange', 'singular': 'Orange', 'fetch_action': 'fetchOrange', 'skip_if_exists': False}]
 // GENERATED_CONTENT_END:component_header
 
 <template>
@@ -39,8 +39,18 @@ export default {
   vuexModule: [
     
     {
-        name: 'GeneralSettings',
-        extent: 'session'
+        name: 'Apple',
+        extent: 'component'
+    },
+    
+    {
+        name: 'Banana',
+        extent: 'component'
+    },
+    
+    {
+        name: 'Orange',
+        extent: 'component'
     }
     
   ]
@@ -55,13 +65,21 @@ import { useStore } from 'vuex'
 // GENERATED_CONTENT_START:typescript_interfaces
 // Defining Interface
 
-interface GeneralSettings {
+interface Apple {
     
-    settingId: number, 
+    appleId: number
     
-    settingName: string, 
+}
+
+interface Banana {
     
-    settingIntroduce: string
+    bananaId: number
+    
+}
+
+interface Orange {
+    
+    orangeId: number
     
 }
 
@@ -72,8 +90,18 @@ interface GeneralSettings {
 const vuexModules = [
     
     {
-        name: 'GeneralSettings',
-        extent: 'session'
+        name: 'Apple',
+        extent: 'component'
+    },
+    
+    {
+        name: 'Banana',
+        extent: 'component'
+    },
+    
+    {
+        name: 'Orange',
+        extent: 'component'
     }
     
 ]
@@ -119,8 +147,8 @@ const waitForModule = (moduleName: string, timeout = 2000) => {
 // GENERATED_CONTENT_START:module_fetch_functions
 // Create fetch functions for each module
 
-const fetchGeneralSetting = async (skipIfExists = true) => {
-    const moduleName = 'GeneralSettings'
+const fetchApple = async (skipIfExists = false) => {
+    const moduleName = 'Apple'
     // Skip existing modules
     if (store.hasModule(moduleName)) {
         if (skipIfExists) {
@@ -129,7 +157,41 @@ const fetchGeneralSetting = async (skipIfExists = true) => {
     }
     try {
         await waitForModule(moduleName)
-        await store.dispatch(`${moduleName}/fetchGeneralSetting`)
+        await store.dispatch(`${moduleName}/fetchApple`)
+    } catch (error) {
+        console.error(`Error loading module ${moduleName}: ${error.message}`)
+        throw error
+    }
+}
+
+const fetchBanana = async (skipIfExists = false) => {
+    const moduleName = 'Banana'
+    // Skip existing modules
+    if (store.hasModule(moduleName)) {
+        if (skipIfExists) {
+            return { success: true, skipped: true, reason: 'The module already exists' }
+        }
+    }
+    try {
+        await waitForModule(moduleName)
+        await store.dispatch(`${moduleName}/fetchBanana`)
+    } catch (error) {
+        console.error(`Error loading module ${moduleName}: ${error.message}`)
+        throw error
+    }
+}
+
+const fetchOrange = async (skipIfExists = false) => {
+    const moduleName = 'Orange'
+    // Skip existing modules
+    if (store.hasModule(moduleName)) {
+        if (skipIfExists) {
+            return { success: true, skipped: true, reason: 'The module already exists' }
+        }
+    }
+    try {
+        await waitForModule(moduleName)
+        await store.dispatch(`${moduleName}/fetchOrange`)
     } catch (error) {
         console.error(`Error loading module ${moduleName}: ${error.message}`)
         throw error
@@ -151,7 +213,11 @@ const fetchAllModules = async () => {
     try {
         await Promise.all([
             
-            fetchGeneralSetting()
+            fetchApple(),
+            
+            fetchBanana(),
+            
+            fetchOrange()
             
         ])
         console.log('All modules data loaded successfully')

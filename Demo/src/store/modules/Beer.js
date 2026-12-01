@@ -1,8 +1,8 @@
 // GENERATED_CONTENT_START:module_header
-// Automatically generated Vuex module - ShopList
-// Generation time: 2026-11-27 10:01:15
+// Automatically generated Vuex module - Beer
+// Generation time: 2026-11-30 21:36:15
 // WARNING: Do not modify the content inside GENERATED_CONTENT blocks.
-// shopLists:{'shopId': 'number', 'shopName': 'string', 'shopIntroduce': 'string'}
+// beerList:{'beerId': 'number'}
 // GENERATED_CONTENT_END:module_header
 
 import api from '@/api/axios'
@@ -12,27 +12,27 @@ export default {
 
   state: () => ({
     // GENERATED_CONTENT_START:state_generated_field
-    shopLists: [],
+    beerList: [],
     // GENERATED_CONTENT_END:state_generated_field
   }),
 
   mutations: {
     // GENERATED_CONTENT_START:mutation_set_data
-    SET_SHOP_LIST(state, payload) {
-      state.shopLists = payload
+    SET_BEER(state, payload) {
+      state.beerList = payload
     },
     // GENERATED_CONTENT_END:mutation_set_data
   },
 
   actions: {
     // GENERATED_CONTENT_START:action_fetch_data
-    async fetchShopList({ commit }) {
+    async fetchBeer({ commit }) {
       try {
         const response = await api.()
-        commit('SET_SHOP_LIST', response.data)
+        commit('SET_BEER', response.data)
         return response.data
       } catch (error) {
-        console.error('load ShopList failed:', error)
+        console.error('load Beer failed:', error)
         throw error
       }
     },

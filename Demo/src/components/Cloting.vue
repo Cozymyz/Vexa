@@ -1,8 +1,8 @@
 // GENERATED_CONTENT_START:component_header
-// Automatically generated Vue component - ShopsNearBy.vue
-// Generation time: 2026-11-27 10:01:15
+// Automatically generated Vue component - Cloting.vue
+// Generation time: 2026-11-30 21:27:52
 // WARNING: Do not modify the content inside GENERATED_CONTENT blocks.
-// modules: [{'extent': 'session', 'fields': {'settingId': 'number', 'settingName': 'string', 'settingIntroduce': 'string'}, 'name': 'GeneralSettings', 'singular': 'GeneralSetting', 'fetch_action': 'fetchGeneralSetting', 'skip_if_exists': True}, {'extent': 'component', 'fields': {'shopId': 'number', 'shopName': 'string', 'shopIntroduce': 'string'}, 'name': 'ShopList', 'singular': 'ShopList', 'fetch_action': 'fetchShopList', 'skip_if_exists': False}, {'extent': 'component', 'fields': {'genreId': 'number', 'genreName': 'string', 'genreIntroduce': 'string'}, 'name': 'GenreList', 'singular': 'GenreList', 'fetch_action': 'fetchGenreList', 'skip_if_exists': False}, {'extent': 'component', 'fields': {'userlocationId': 'number', 'userlocationName': 'string', 'userlocationIntroduce': 'string'}, 'name': 'UserLocation', 'singular': 'UserLocation', 'fetch_action': 'fetchUserLocation', 'skip_if_exists': False}]
+// modules: [{'extent': 'component', 'fields': {'menId': 'number'}, 'name': 'Men', 'singular': 'Man', 'fetch_action': 'fetchMan', 'skip_if_exists': False}, {'extent': 'component', 'fields': {'womenaId': 'number'}, 'name': 'Women', 'singular': 'Woman', 'fetch_action': 'fetchWoman', 'skip_if_exists': False}, {'extent': 'component', 'fields': {'babiesId': 'number'}, 'name': 'Babies', 'singular': 'Baby', 'fetch_action': 'fetchBaby', 'skip_if_exists': False}]
 // GENERATED_CONTENT_END:component_header
 
 <template>
@@ -39,22 +39,17 @@ export default {
   vuexModule: [
     
     {
-        name: 'GeneralSettings',
-        extent: 'session'
-    },
-    
-    {
-        name: 'ShopList',
+        name: 'Men',
         extent: 'component'
     },
     
     {
-        name: 'GenreList',
+        name: 'Women',
         extent: 'component'
     },
     
     {
-        name: 'UserLocation',
+        name: 'Babies',
         extent: 'component'
     }
     
@@ -70,43 +65,21 @@ import { useStore } from 'vuex'
 // GENERATED_CONTENT_START:typescript_interfaces
 // Defining Interface
 
-interface GeneralSettings {
+interface Men {
     
-    settingId: number, 
-    
-    settingName: string, 
-    
-    settingIntroduce: string
+    menId: number
     
 }
 
-interface ShopList {
+interface Women {
     
-    shopId: number, 
-    
-    shopName: string, 
-    
-    shopIntroduce: string
+    womenaId: number
     
 }
 
-interface GenreList {
+interface Babies {
     
-    genreId: number, 
-    
-    genreName: string, 
-    
-    genreIntroduce: string
-    
-}
-
-interface UserLocation {
-    
-    userlocationId: number, 
-    
-    userlocationName: string, 
-    
-    userlocationIntroduce: string
+    babiesId: number
     
 }
 
@@ -117,22 +90,17 @@ interface UserLocation {
 const vuexModules = [
     
     {
-        name: 'GeneralSettings',
-        extent: 'session'
-    },
-    
-    {
-        name: 'ShopList',
+        name: 'Men',
         extent: 'component'
     },
     
     {
-        name: 'GenreList',
+        name: 'Women',
         extent: 'component'
     },
     
     {
-        name: 'UserLocation',
+        name: 'Babies',
         extent: 'component'
     }
     
@@ -179,8 +147,8 @@ const waitForModule = (moduleName: string, timeout = 2000) => {
 // GENERATED_CONTENT_START:module_fetch_functions
 // Create fetch functions for each module
 
-const fetchGeneralSetting = async (skipIfExists = true) => {
-    const moduleName = 'GeneralSettings'
+const fetchMan = async (skipIfExists = false) => {
+    const moduleName = 'Men'
     // Skip existing modules
     if (store.hasModule(moduleName)) {
         if (skipIfExists) {
@@ -189,15 +157,15 @@ const fetchGeneralSetting = async (skipIfExists = true) => {
     }
     try {
         await waitForModule(moduleName)
-        await store.dispatch(`${moduleName}/fetchGeneralSetting`)
+        await store.dispatch(`${moduleName}/fetchMan`)
     } catch (error) {
         console.error(`Error loading module ${moduleName}: ${error.message}`)
         throw error
     }
 }
 
-const fetchShopList = async (skipIfExists = false) => {
-    const moduleName = 'ShopList'
+const fetchWoman = async (skipIfExists = false) => {
+    const moduleName = 'Women'
     // Skip existing modules
     if (store.hasModule(moduleName)) {
         if (skipIfExists) {
@@ -206,15 +174,15 @@ const fetchShopList = async (skipIfExists = false) => {
     }
     try {
         await waitForModule(moduleName)
-        await store.dispatch(`${moduleName}/fetchShopList`)
+        await store.dispatch(`${moduleName}/fetchWoman`)
     } catch (error) {
         console.error(`Error loading module ${moduleName}: ${error.message}`)
         throw error
     }
 }
 
-const fetchGenreList = async (skipIfExists = false) => {
-    const moduleName = 'GenreList'
+const fetchBaby = async (skipIfExists = false) => {
+    const moduleName = 'Babies'
     // Skip existing modules
     if (store.hasModule(moduleName)) {
         if (skipIfExists) {
@@ -223,24 +191,7 @@ const fetchGenreList = async (skipIfExists = false) => {
     }
     try {
         await waitForModule(moduleName)
-        await store.dispatch(`${moduleName}/fetchGenreList`)
-    } catch (error) {
-        console.error(`Error loading module ${moduleName}: ${error.message}`)
-        throw error
-    }
-}
-
-const fetchUserLocation = async (skipIfExists = false) => {
-    const moduleName = 'UserLocation'
-    // Skip existing modules
-    if (store.hasModule(moduleName)) {
-        if (skipIfExists) {
-            return { success: true, skipped: true, reason: 'The module already exists' }
-        }
-    }
-    try {
-        await waitForModule(moduleName)
-        await store.dispatch(`${moduleName}/fetchUserLocation`)
+        await store.dispatch(`${moduleName}/fetchBaby`)
     } catch (error) {
         console.error(`Error loading module ${moduleName}: ${error.message}`)
         throw error
@@ -262,13 +213,11 @@ const fetchAllModules = async () => {
     try {
         await Promise.all([
             
-            fetchGeneralSetting(),
+            fetchMan(),
             
-            fetchShopList(),
+            fetchWoman(),
             
-            fetchGenreList(),
-            
-            fetchUserLocation()
+            fetchBaby()
             
         ])
         console.log('All modules data loaded successfully')

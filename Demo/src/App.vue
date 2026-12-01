@@ -12,19 +12,19 @@
 	export default {
 	    name: 'App',
 	    components: {},
-	    setup(){ // 系统创建完成
+	    setup(){
 	      let that = this;
 	      console.log("=setup");
 	      return {
 	 
 	      };
 	    },
-	    mounted() { // 组件初始化完成
+	    mounted() {
 	      let that = this;
 	      console.log("=mounted");
-	      //console.log(that.$refs.page_must.); // 访问子组件
+	      //console.log(that.$refs.page_must.);
 	    },
-	    updated() { // 视图更新
+	    updated() {
 	      let that = this;
 	      console.log("=updated");
 	    },

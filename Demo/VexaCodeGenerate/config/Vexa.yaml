@@ -1,47 +1,70 @@
 components:
-  PreferencesView.vue:
+  Books.vue:
     modules:
-      - name: 'GeneralSettings'
-  Shops.vue:
+      - name: 'JapaneseBooks'
+      - name: 'Magazines'
+  Fruits.vue:
     modules:
-      - name: 'GeneralSettings'
-      - name: 'ShopList'
-      - name: 'GenreList'
-  Genres.vue:
+      - name: 'Apple'
+      - name: 'Banana'
+      - name: 'Orange'
+  Drinks.vue:
     modules:
-      - name: 'GeneralSettings'
-      - name: 'ShopList'
-      - name: 'GenreList'
-  ShopsNearBy.vue:
-    modules:
-      - name: 'GeneralSettings'
-      - name: 'ShopList'
-      - name: 'GenreList'
-      - name: 'UserLocation'
+      - name: 'Cola'
+      - name: 'Beer'
+      - name: 'Tea'
+  # Cloting.vue:
+  #   modules:
+  #     - name: 'Men'
+  #     - name: 'Women'
+  #     - name: 'Babies'
       
 
 modules:
-  GeneralSettings:
+  JapaneseBooks:
     extent: 'session'
     fields:
-      settingId: number
-      settingName: string
-      settingIntroduce: string
-  ShopList:
+      bookId: number
+      bookName: string
+  Magazines:
     extent: 'component'
     fields:
-      shopId: number
-      shopName: string
-      shopIntroduce: string
-  GenreList:
+      magazineId: number
+      magazineName: string
+  Apple:
     extent: 'component'
     fields:
-      genreId: number
-      genreName: string
-      genreIntroduce: string
-  UserLocation:
+      appleId: number
+  Banana:
     extent: 'component'
     fields:
-      userlocationId: number
-      userlocationName: string
-      userlocationIntroduce: string
+      bananaId: number
+  Orange:
+    extent: 'component'
+    fields:
+      orangeId: number
+  Cola:
+    extent: 'component'
+    fields:
+      colaId: number
+  Beer:
+    extent: 'session'
+    fields:
+      beerId: number
+  Tea:
+    extent: 'component'
+    fields:
+      teaId: number
+      teaName: string
+  # Men:
+  #   extent: 'component'
+  #   fields:
+  #     menId: number
+  # Women:
+  #   extent: 'component'
+  #   fields:
+  #     womenaId: number
+  # Babies:
+  #   extent: 'component'
+  #   fields:
+  #     babiesId: number

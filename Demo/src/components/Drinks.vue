@@ -1,8 +1,8 @@
 // GENERATED_CONTENT_START:component_header
-// Automatically generated Vue component - Genres.vue
-// Generation time: 2026-11-27 10:01:15
+// Automatically generated Vue component - Drinks.vue
+// Generation time: 2026-11-30 21:36:15
 // WARNING: Do not modify the content inside GENERATED_CONTENT blocks.
-// modules: [{'extent': 'session', 'fields': {'settingId': 'number', 'settingName': 'string', 'settingIntroduce': 'string'}, 'name': 'GeneralSettings', 'singular': 'GeneralSetting', 'fetch_action': 'fetchGeneralSetting', 'skip_if_exists': True}, {'extent': 'component', 'fields': {'shopId': 'number', 'shopName': 'string', 'shopIntroduce': 'string'}, 'name': 'ShopList', 'singular': 'ShopList', 'fetch_action': 'fetchShopList', 'skip_if_exists': False}, {'extent': 'component', 'fields': {'genreId': 'number', 'genreName': 'string', 'genreIntroduce': 'string'}, 'name': 'GenreList', 'singular': 'GenreList', 'fetch_action': 'fetchGenreList', 'skip_if_exists': False}]
+// modules: [{'extent': 'component', 'fields': {'colaId': 'number'}, 'name': 'Cola', 'singular': 'Cola', 'fetch_action': 'fetchCola', 'skip_if_exists': False}, {'extent': 'session', 'fields': {'beerId': 'number'}, 'name': 'Beer', 'singular': 'Beer', 'fetch_action': 'fetchBeer', 'skip_if_exists': True}, {'extent': 'component', 'fields': {'teaId': 'number', 'teaName': 'string'}, 'name': 'Tea', 'singular': 'Tea', 'fetch_action': 'fetchTea', 'skip_if_exists': False}]
 // GENERATED_CONTENT_END:component_header
 
 <template>
@@ -39,17 +39,17 @@ export default {
   vuexModule: [
     
     {
-        name: 'GeneralSettings',
-        extent: 'session'
-    },
-    
-    {
-        name: 'ShopList',
+        name: 'Cola',
         extent: 'component'
     },
     
     {
-        name: 'GenreList',
+        name: 'Beer',
+        extent: 'session'
+    },
+    
+    {
+        name: 'Tea',
         extent: 'component'
     }
     
@@ -65,33 +65,23 @@ import { useStore } from 'vuex'
 // GENERATED_CONTENT_START:typescript_interfaces
 // Defining Interface
 
-interface GeneralSettings {
+interface Cola {
     
-    settingId: number, 
-    
-    settingName: string, 
-    
-    settingIntroduce: string
+    colaId: number
     
 }
 
-interface ShopList {
+interface Beer {
     
-    shopId: number, 
-    
-    shopName: string, 
-    
-    shopIntroduce: string
+    beerId: number
     
 }
 
-interface GenreList {
+interface Tea {
     
-    genreId: number, 
+    teaId: number, 
     
-    genreName: string, 
-    
-    genreIntroduce: string
+    teaName: string
     
 }
 
@@ -102,17 +92,17 @@ interface GenreList {
 const vuexModules = [
     
     {
-        name: 'GeneralSettings',
-        extent: 'session'
-    },
-    
-    {
-        name: 'ShopList',
+        name: 'Cola',
         extent: 'component'
     },
     
     {
-        name: 'GenreList',
+        name: 'Beer',
+        extent: 'session'
+    },
+    
+    {
+        name: 'Tea',
         extent: 'component'
     }
     
@@ -159,8 +149,8 @@ const waitForModule = (moduleName: string, timeout = 2000) => {
 // GENERATED_CONTENT_START:module_fetch_functions
 // Create fetch functions for each module
 
-const fetchGeneralSetting = async (skipIfExists = true) => {
-    const moduleName = 'GeneralSettings'
+const fetchCola = async (skipIfExists = false) => {
+    const moduleName = 'Cola'
     // Skip existing modules
     if (store.hasModule(moduleName)) {
         if (skipIfExists) {
@@ -169,15 +159,15 @@ const fetchGeneralSetting = async (skipIfExists = true) => {
     }
     try {
         await waitForModule(moduleName)
-        await store.dispatch(`${moduleName}/fetchGeneralSetting`)
+        await store.dispatch(`${moduleName}/fetchCola`)
     } catch (error) {
         console.error(`Error loading module ${moduleName}: ${error.message}`)
         throw error
     }
 }
 
-const fetchShopList = async (skipIfExists = false) => {
-    const moduleName = 'ShopList'
+const fetchBeer = async (skipIfExists = true) => {
+    const moduleName = 'Beer'
     // Skip existing modules
     if (store.hasModule(moduleName)) {
         if (skipIfExists) {
@@ -186,15 +176,15 @@ const fetchShopList = async (skipIfExists = false) => {
     }
     try {
         await waitForModule(moduleName)
-        await store.dispatch(`${moduleName}/fetchShopList`)
+        await store.dispatch(`${moduleName}/fetchBeer`)
     } catch (error) {
         console.error(`Error loading module ${moduleName}: ${error.message}`)
         throw error
     }
 }
 
-const fetchGenreList = async (skipIfExists = false) => {
-    const moduleName = 'GenreList'
+const fetchTea = async (skipIfExists = false) => {
+    const moduleName = 'Tea'
     // Skip existing modules
     if (store.hasModule(moduleName)) {
         if (skipIfExists) {
@@ -203,7 +193,7 @@ const fetchGenreList = async (skipIfExists = false) => {
     }
     try {
         await waitForModule(moduleName)
-        await store.dispatch(`${moduleName}/fetchGenreList`)
+        await store.dispatch(`${moduleName}/fetchTea`)
     } catch (error) {
         console.error(`Error loading module ${moduleName}: ${error.message}`)
         throw error
@@ -225,11 +215,11 @@ const fetchAllModules = async () => {
     try {
         await Promise.all([
             
-            fetchGeneralSetting(),
+            fetchCola(),
             
-            fetchShopList(),
+            fetchBeer(),
             
-            fetchGenreList()
+            fetchTea()
             
         ])
         console.log('All modules data loaded successfully')

@@ -4,31 +4,25 @@
 			<el-main>
 				<router-view></router-view>
 
-				<el-header>Vexa Demo</el-header>
+				<el-header>Amason Demo</el-header>
 
 				<el-row :gutter="30">
 
 					<el-col :span="6">
 						<div class="vuecomponent grid-content ep-bg-purple" @click="openDrawer1">
-							<span style="margin: auto;">Preferences View</span>
+							<span style="margin: auto;">Books</span>
 						</div>
 					</el-col>
 
 					<el-col :span="6">
 						<div class="vuecomponent grid-content ep-bg-purple" @click="openDrawer2">
-							<span style="margin: auto;">Shops</span>
+							<span style="margin: auto;">Fruits</span>
 						</div>
 					</el-col>
 
 					<el-col :span="6">
 						<div class="vuecomponent grid-content ep-bg-purple" @click="openDrawer3">
-							<span style="margin: auto;">Genres</span>
-						</div>
-					</el-col>
-
-					<el-col :span="6">
-						<div class="vuecomponent grid-content ep-bg-purple" @click="openDrawer4">
-							<span style="margin: auto;">Shops Near By</span>
+							<span style="margin: auto;">Drinks</span>
 						</div>
 					</el-col>
 
@@ -37,31 +31,24 @@
 				<!-- Dynamically loading components -->
 
 				<component
-					:is="PreferencesView"
+					:is="Books"
 					v-if="drawer1"
 					v-model:visible="drawer1"
-					:ref="PreferencesView"
+					:ref="Books"
 				/>
 
 				<component
-					:is="Shops"
+					:is="Fruits"
 					v-if="drawer2"
 					v-model:visible="drawer2"
-					:ref="Shops"
+					:ref="Fruits"
 				/>
 
 				<component
-					:is="Genres"
+					:is="Drinks"
 					v-if="drawer3"
 					v-model:visible="drawer3"
-					:ref="Genres"
-				/>
-
-				<component
-					:is="ShopsNearBy"
-					v-if="drawer4"
-					v-model:visible="drawer4"
-					:ref="ShopsNearBy"
+					:ref="Drinks"
 				/>
 
 			</el-main>
@@ -74,27 +61,23 @@ import { ref, defineAsyncComponent } from 'vue'
 
 
 const drawer1 = ref(false)
-const PreferencesView = ref(null)
+const Books = ref(null)
 
 
 const drawer2 = ref(false)
-const Shops = ref(null)
+const Fruits = ref(null)
 
 
 const drawer3 = ref(false)
-const Genres = ref(null)
-
-
-const drawer4 = ref(false)
-const ShopsNearBy = ref(null)
+const Drinks = ref(null)
 
 
 
 const openDrawer1 = async () => {
   drawer1.value = true
-  if (!PreferencesView.value) {
-    PreferencesView.value = defineAsyncComponent(() => 
-      import('@/components/PreferencesView.vue')
+  if (!Books.value) {
+    Books.value = defineAsyncComponent(() => 
+      import('@/components/Books.vue')
     )
   }
 }
@@ -102,9 +85,9 @@ const openDrawer1 = async () => {
 
 const openDrawer2 = async () => {
   drawer2.value = true
-  if (!Shops.value) {
-    Shops.value = defineAsyncComponent(() => 
-      import('@/components/Shops.vue')
+  if (!Fruits.value) {
+    Fruits.value = defineAsyncComponent(() => 
+      import('@/components/Fruits.vue')
     )
   }
 }
@@ -112,19 +95,9 @@ const openDrawer2 = async () => {
 
 const openDrawer3 = async () => {
   drawer3.value = true
-  if (!Genres.value) {
-    Genres.value = defineAsyncComponent(() => 
-      import('@/components/Genres.vue')
-    )
-  }
-}
-
-
-const openDrawer4 = async () => {
-  drawer4.value = true
-  if (!ShopsNearBy.value) {
-    ShopsNearBy.value = defineAsyncComponent(() => 
-      import('@/components/ShopsNearBy.vue')
+  if (!Drinks.value) {
+    Drinks.value = defineAsyncComponent(() => 
+      import('@/components/Drinks.vue')
     )
   }
 }

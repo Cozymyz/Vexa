@@ -1,8 +1,8 @@
 // GENERATED_CONTENT_START:module_header
-// Automatically generated Vuex module - UserLocation
-// Generation time: 2026-11-27 10:01:15
+// Automatically generated Vuex module - Magazines
+// Generation time: 2026-11-30 21:36:15
 // WARNING: Do not modify the content inside GENERATED_CONTENT blocks.
-// userLocations:{'userlocationId': 'number', 'userlocationName': 'string', 'userlocationIntroduce': 'string'}
+// magazinesList:{'magazineId': 'number', 'magazineName': 'string'}
 // GENERATED_CONTENT_END:module_header
 
 import api from '@/api/axios'
@@ -12,27 +12,27 @@ export default {
 
   state: () => ({
     // GENERATED_CONTENT_START:state_generated_field
-    userLocations: [],
+    magazinesList: [],
     // GENERATED_CONTENT_END:state_generated_field
   }),
 
   mutations: {
     // GENERATED_CONTENT_START:mutation_set_data
-    SET_USER_LOCATION(state, payload) {
-      state.userLocations = payload
+    SET_MAGAZINES(state, payload) {
+      state.magazinesList = payload
     },
     // GENERATED_CONTENT_END:mutation_set_data
   },
 
   actions: {
     // GENERATED_CONTENT_START:action_fetch_data
-    async fetchUserLocation({ commit }) {
+    async fetchMagazine({ commit }) {
       try {
         const response = await api.()
-        commit('SET_USER_LOCATION', response.data)
+        commit('SET_MAGAZINES', response.data)
         return response.data
       } catch (error) {
-        console.error('load UserLocation failed:', error)
+        console.error('load Magazines failed:', error)
         throw error
       }
     },

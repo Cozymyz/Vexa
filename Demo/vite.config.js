@@ -1,7 +1,7 @@
 /*
  * @Author: Meiyizhi
  * @Date: 2025-06-05 22:52:25
- * @LastEditTime: 2025-12-04 11:12:37
+ * @LastEditTime: 2026-11-27 14:11:56
  * @Description: 
  */
 import { defineConfig } from 'vite'
@@ -21,29 +21,29 @@ export default defineConfig({
 		AutoImport({
 			resolvers: [ElementPlusResolver()],
 			imports: ['vue', 'vue-router'],
-			dts: 'src/auto-imports.d.ts', // 生成自动导入的声明文件
+			dts: 'src/auto-imports.d.ts',
 		}),
 		Components({
 			resolvers: [
 				ElementPlusResolver({
-					importStyle: 'sass', // 使用更高效的 SASS 样式
+					importStyle: 'sass',
 				})
 			],
-			dts: 'src/components.d.ts', // 生成组件声明文件
+			dts: 'src/components.d.ts',
 		})
 	],
 	resolve: {
 		alias: {
-			"@": resolve(__dirname, "./src"), // 设置为@ 则使用时为 "@/components/index.module.css"
-			"@components": resolve(__dirname, "./src/components"), // 使用时为 "@components/HelloWorld.vue"
+			"@": resolve(__dirname, "./src"),
+			"@components": resolve(__dirname, "./src/components"),
 		},
 	},
 	server: {
 		// host: '0.0.0.0',
-		port: 8080, // 本地服务端口
+		port: 8080,
 		https: false,
-		strictPort: true ,// 设为 true 时若端口已被占用则会直接退出，而不是尝试下一个可用端口
-		proxy: { // 代理
+		strictPort: true ,
+		proxy: {
 			'/api': {
 				target: 'http://localhost:7788/',
 				changeOrigin: true,
