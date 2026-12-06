@@ -13,11 +13,11 @@ components:
       - name: 'Cola'
       - name: 'Beer'
       - name: 'Tea'
-  # Cloting.vue:
-  #   modules:
-  #     - name: 'Men'
-  #     - name: 'Women'
-  #     - name: 'Babies'
+  Cloting.vue:
+    modules:
+      - name: 'Men'
+      - name: 'Women'
+      - name: 'Babies'
       
 
 modules:
@@ -56,15 +56,15 @@ modules:
     fields:
       teaId: number
       teaName: string
-  # Men:
-  #   extent: 'component'
-  #   fields:
-  #     menId: number
-  # Women:
-  #   extent: 'component'
-  #   fields:
-  #     womenaId: number
-  # Babies:
-  #   extent: 'component'
-  #   fields:
-  #     babiesId: number
+  Men:
+    extent: 'component'
+    fields:
+      menId: number
+  Women:
+    extent: 'component'
+    fields:
+      womenaId: number
+  Babies:
+    extent: 'component'
+    fields:
+      babiesId: number

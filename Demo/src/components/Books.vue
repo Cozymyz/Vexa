@@ -1,6 +1,6 @@
 // GENERATED_CONTENT_START:component_header
 // Automatically generated Vue component - Books.vue
-// Generation time: 2026-11-30 21:36:15
+// Generation time: 2026-12-05 12:08:40
 // WARNING: Do not modify the content inside GENERATED_CONTENT blocks.
 // modules: [{'extent': 'session', 'fields': {'bookId': 'number', 'bookName': 'string'}, 'name': 'JapaneseBooks', 'singular': 'JapaneseBook', 'fetch_action': 'fetchJapaneseBook', 'skip_if_exists': True}, {'extent': 'component', 'fields': {'magazineId': 'number', 'magazineName': 'string'}, 'name': 'Magazines', 'singular': 'Magazine', 'fetch_action': 'fetchMagazine', 'skip_if_exists': False}]
 // GENERATED_CONTENT_END:component_header

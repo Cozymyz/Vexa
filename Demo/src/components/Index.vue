@@ -26,6 +26,12 @@
 						</div>
 					</el-col>
 
+					<el-col :span="6">
+						<div class="vuecomponent grid-content ep-bg-purple" @click="openDrawer4">
+							<span style="margin: auto;">Cloting</span>
+						</div>
+					</el-col>
+
 				</el-row>
 
 				<!-- Dynamically loading components -->
@@ -51,6 +57,13 @@
 					:ref="Drinks"
 				/>
 
+				<component
+					:is="Cloting"
+					v-if="drawer4"
+					v-model:visible="drawer4"
+					:ref="Cloting"
+				/>
+
 			</el-main>
 		</el-container>
 	</div>
@@ -70,6 +83,10 @@ const Fruits = ref(null)
 
 const drawer3 = ref(false)
 const Drinks = ref(null)
+
+
+const drawer4 = ref(false)
+const Cloting = ref(null)
 
 
 
@@ -98,6 +115,16 @@ const openDrawer3 = async () => {
   if (!Drinks.value) {
     Drinks.value = defineAsyncComponent(() => 
       import('@/components/Drinks.vue')
+    )
+  }
+}
+
+
+const openDrawer4 = async () => {
+  drawer4.value = true
+  if (!Cloting.value) {
+    Cloting.value = defineAsyncComponent(() => 
+      import('@/components/Cloting.vue')
     )
   }
 }

@@ -1,6 +1,6 @@
 // GENERATED_CONTENT_START:module_header
 // Automatically generated Vuex module - Tea
-// Generation time: 2026-11-30 21:36:15
+// Generation time: 2026-12-05 12:08:40
 // WARNING: Do not modify the content inside GENERATED_CONTENT blocks.
 // teaList:{'teaId': 'number', 'teaName': 'string'}
 // GENERATED_CONTENT_END:module_header

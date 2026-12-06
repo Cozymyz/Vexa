@@ -1,6 +1,6 @@
 // GENERATED_CONTENT_START:component_header
 // Automatically generated Vue component - Drinks.vue
-// Generation time: 2026-11-30 21:36:15
+// Generation time: 2026-12-05 12:08:40
 // WARNING: Do not modify the content inside GENERATED_CONTENT blocks.
 // modules: [{'extent': 'component', 'fields': {'colaId': 'number'}, 'name': 'Cola', 'singular': 'Cola', 'fetch_action': 'fetchCola', 'skip_if_exists': False}, {'extent': 'session', 'fields': {'beerId': 'number'}, 'name': 'Beer', 'singular': 'Beer', 'fetch_action': 'fetchBeer', 'skip_if_exists': True}, {'extent': 'component', 'fields': {'teaId': 'number', 'teaName': 'string'}, 'name': 'Tea', 'singular': 'Tea', 'fetch_action': 'fetchTea', 'skip_if_exists': False}]
 // GENERATED_CONTENT_END:component_header

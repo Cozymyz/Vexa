@@ -1,6 +1,6 @@
 // GENERATED_CONTENT_START:component_header
 // Automatically generated Vue component - Fruits.vue
-// Generation time: 2026-11-30 21:36:15
+// Generation time: 2026-12-05 12:08:40
 // WARNING: Do not modify the content inside GENERATED_CONTENT blocks.
 // modules: [{'extent': 'component', 'fields': {'appleId': 'number'}, 'name': 'Apple', 'singular': 'Apple', 'fetch_action': 'fetchApple', 'skip_if_exists': False}, {'extent': 'component', 'fields': {'bananaId': 'number'}, 'name': 'Banana', 'singular': 'Banana', 'fetch_action': 'fetchBanana', 'skip_if_exists': False}, {'extent': 'component', 'fields': {'orangeId': 'number'}, 'name': 'Orange', 'singular': 'Orange', 'fetch_action': 'fetchOrange', 'skip_if_exists': False}]
 // GENERATED_CONTENT_END:component_header
